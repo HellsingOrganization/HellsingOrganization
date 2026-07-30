@@ -10,13 +10,5 @@
 
 
 
-<p align="center">$\color{#FFFAFA}{{▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄}}$<p>
-<p align="center">$\color{#F71D43FF}{{BLOODYWINTER}}$<p>
-
-
-
-<p align="center">$\color{#544D4D}{\text{Guitarist and Horror fanatic.}}$
-<p align="center">$\color{#544D4D}{\text{17y/o  C+H　 　 Whisper to Int, I'm usally offtab or busy, be patient.}}$
-<p align="center">$\color{#544D4D}{\text{ }}$
 
 </p>
