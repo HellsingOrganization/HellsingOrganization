@@ -21,6 +21,7 @@
   <br clear="both">
 
   <img width="540" height="260" alt="tumblr-gif (1)" src="https://github.com/user-attachments/assets/ceb4a984-7bb9-42a8-87ba-439da248240f" />
+    <p align="center">$\color{#544D4D}{\text{ }}$
     <br clear="both">
 
 <img width="99" height="56" alt="tumblr_4081478a5821909edbf49d637a9a30f1_a8233fee_100" src="https://github.com/user-attachments/assets/b8dd171d-c450-4749-923a-ce6ad833e5f8" />
