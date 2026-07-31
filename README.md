@@ -17,18 +17,15 @@
 <p align="center">$\color{#F71D43FF}{{BYI}}$<p>
 
  <p align="center">$\color{#544D4D}{\text{I'm extremely blunt, and may come off as rude. IWC if you do not fancy that.}}$
-
-<p align="center".
-<b> <a href="https://bloodywinter.atabook.org/">‎新</a> </b>
-</p>   
-   <br clear="both">
+<br clear="both">
   
 
   <img width="540" height="260" alt="tumblr-gif (1)" src="https://github.com/user-attachments/assets/ceb4a984-7bb9-42a8-87ba-439da248240f" />
     <p align="center">$\color{#544D4D}{\text{ }}$
-
 <br clear="both">
-  
+<p align="center".
+<b> <a href="https://bloodywinter.atabook.org/">‎新BOOK</a> </b>
+</p>     
 
 <img width="99" height="56" alt="tumblr_4081478a5821909edbf49d637a9a30f1_a8233fee_100" src="https://github.com/user-attachments/assets/b8dd171d-c450-4749-923a-ce6ad833e5f8" />
 <img width="99" height="56" alt="tumblr_5d094ff06afb2673ef89cb4f0de87ef9_40153b78_100" src="https://github.com/user-attachments/assets/d2ef8a6c-fca3-4801-9ab2-208f3606e255" />
