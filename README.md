@@ -19,6 +19,7 @@
 <p align="center">$\color{#F71D43FF}{{BYI}}$<p>
 
  <p align="center">$\color{#544D4D}{\text{I'm extremely blunt, and may come off as rude. IWC if you do not fancy that.}}$
+  <p align="center">$\color{#544D4D}{\text{I am 18, if you are below 16 do not interact with me.}}$
 <p align="center">$\color{#544D4D}{\text{ }}$
 
  <br clear="both">
